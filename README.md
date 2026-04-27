@@ -1,2 +1,2 @@
-# heat-unit-convert
-A simple Python program that converts temperature from Celsius to Fahrenheit using functions. This project demonstrates basic Python concepts like user input, arithmetic operations, and function usage.
+bubble-sort-visualizer
+A This project implements the Bubble Sort algorithm using functions in Python. It sorts a list of elements by repeatedly comparing adjacent elements and swapping them if they are in the wrong order. The program is written in a modular way using functions to make the code clean, reusable, and easy to understand for beginners learning sorting algorithms and basic programming concepts.
